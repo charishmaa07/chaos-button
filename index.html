@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Chaos Button</title>
+<link rel="icon" href="images/favicon.ico">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+    <div id="loadingScreen">
+
+<div id="loaderBox">
+
+<h1>☢ CHAOS BUTTON</h1>
+
+<p>Loading Chaos...</p>
+
+<div class="loader"></div>
+
+<p class="credit">
+
+Created by <b>Charishma Sureddi</b>
+
+</p>
+
+</div>
+
+</div>
+
+<div id="backgroundGlow"></div>
+
+<div id="container">
+
+<h1 id="title">
+☢ CHAOS BUTTON
+</h1>
+
+<p id="subtitle">
+Seriously... Don't Press It.
+</p>
+
+<button id="chaosButton">
+DO NOT PRESS
+</button>
+
+<div id="counter">
+    <div id="gamePanel">
+
+<div class="card">
+<h3>⭐ Score</h3>
+<p id="score">0</p>
+</div>
+
+<div class="card">
+<h3>🔥 Level</h3>
+<p id="level">1</p>
+</div>
+
+<div class="card">
+<h3>🎁 Mystery</h3>
+<p id="mystery">Locked</p>
+</div>
+
+</div>
+
+<br>
+
+<button id="resetGame">
+Reset Progress
+</button>
+
+Clicks : 0
+
+</div>
+
+<div id="achievement">
+
+🏆 No Achievements Yet
+
+</div>
+<div id="achievementPopup">
+
+<h2>
+
+🏆 Achievement Unlocked
+
+</h2>
+
+<p id="achievementText">
+
+Welcome to Chaos Button!
+
+</p>
+
+</div>
+
+</div>
+
+<div id="emojiContainer"></div>
+
+<div id="popupContainer"></div>
+
+<div id="particleContainer"></div>
+
+<audio id="clickSound">
+<source src="sounds/click.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="boomSound">
+<source src="sounds/boom.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="laughSound">
+<source src="sounds/laugh.mp3" type="audio/mpeg">
+</audio>
+
+<script src="effects.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
+<footer>
+
+Designed & Developed by
+
+<b>Charishma Sureddi</b>
+
+❤️ 2026
+
+</footer>
